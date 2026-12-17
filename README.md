@@ -1,2 +1,2 @@
 # TryHackMe Writeups
-/TryHackMe_Logo.svg
+![This is an image](TryHackMe_Logo.svg)
